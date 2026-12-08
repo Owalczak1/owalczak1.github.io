@@ -7,10 +7,10 @@ function setupTaskPrompt() {
     const prompt = section.querySelector("output");
     const button = section.querySelector('button[type="button"]');
     const examples = [
-        "Rename a batch of lecture files the same way every week.",
-        "Turn a repeated folder of downloads into a tidy list.",
-        "Make a one-step shortcut for a task you do every class day.",
-        "Convert a small set of notes into a consistent checklist."
+        "A weather-ready camera birdhouse for close-up backyard views.",
+        "A compact house for a sheltered balcony or small garden.",
+        "A clear-view observation box with a side-view camera.",
+        "A complete starter kit with mounting hardware and a cleaning brush."
     ];
 
     if (!prompt || !button) {
@@ -36,9 +36,9 @@ function setupTaskFitCheck() {
         const clearResult = form.elements.namedItem("clear-result").value;
 
         if (sameSteps === "yes" && clearResult === "yes") {
-            result.textContent = "Good fit: we can explore one small, testable automation.";
+            result.textContent = "Good fit: this location could support a safely mounted camera birdhouse.";
         } else {
-            result.textContent = "It may need a narrower starting point. Choose one repeatable step with a clear result.";
+            result.textContent = "Plan a safer mounting location with shade and weather protection before choosing a house.";
         }
     });
 }
@@ -56,10 +56,9 @@ function setupSavingsEstimator() {
             return;
         }
 
-        const minutes = Number(form.elements.namedItem("task-minutes").value);
-        const repeats = Number(form.elements.namedItem("weekly-repeats").value);
-        const weeklyMinutes = minutes * repeats;
-        result.textContent = `If an automation removed this task, it could save about ${weeklyMinutes} minutes (${(weeklyMinutes / 60).toFixed(1)} hours) each week.`;
+        const birdhousePrice = Number(form.elements.namedItem("birdhouse-price").value);
+        const kitPrice = Number(form.elements.namedItem("kit-price").value);
+        result.textContent = `Estimated package price: $${birdhousePrice + kitPrice}.`;
     });
 }
 

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore Woodpecker's small menu of scripts, shortcuts, and mini-tools for repetitive tasks.">
+    <meta name="description" content="Explore Outstanding Woodpecker's camera birdhouses and backyard wildlife viewing accessories.">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,30 +16,37 @@
     <template data-include="components/header.html" data-replace="%page%:services"></template>
     <main>
         <h2>Outstanding Woodpecker: Services</h2>
-        <p>Our menu has three kinds of small solution: a script for a repeatable sequence, a shortcut for a frequently used action, or a mini-tool for a simple transformation such as renaming a batch of files. Each starts with one specific task and ends with a working example.</p>
-        <p>We do not take on full websites, account recovery, device repair, or tools that collect sensitive information. If a task needs a larger system, we will help outline the next step rather than disguise a big project as a quick fix.</p>
+        <p>Our collection includes camera-ready birdhouses for small birds, weather-resistant camera boxes for year-round use, and observation accessories for comfortable remote viewing.</p>
+        <p>We focus on simple backyard setups and do not sell equipment intended to disturb active nests. Placement and camera settings should keep wildlife calm, protected, and free from unnecessary attention.</p>
         <ul>
-            <li><strong>Script:</strong> repeat a predictable sequence.</li>
-            <li><strong>Shortcut:</strong> make a common action easier to reach.</li>
-            <li><strong>Mini-tool:</strong> handle one small batch or conversion.</li>
+            <li><strong>Backyard:</strong> compact birdhouses for sheltered garden locations.</li>
+            <li><strong>Weather-ready:</strong> reinforced boxes with camera-safe ventilation and drainage.</li>
+            <li><strong>Observation kit:</strong> mounting hardware, a viewing guide, and cleaning tools.</li>
         </ul>
         <section>
-            <h3>Estimate Time For One Repeat Task</h3>
-            <p>Enter the time for one run and how often it happens in a typical week. This estimate assumes the automation removes the entire task and is only a way to compare its potential payoff.</p>
-            <form name="savings-estimator" aria-label="Weekly time-saved estimator">
-                <label>Minutes per run
-                    <input type="number" name="task-minutes" min="1" step="1" value="5" required>
+            <h3>Estimate A Birdhouse Package</h3>
+            <p>Choose a camera birdhouse and an optional observation kit to estimate a complete starter package.</p>
+            <form name="savings-estimator" aria-label="Birdhouse package estimator">
+                <label>Birdhouse model
+                    <select name="birdhouse-price" required>
+                        <option value="79">Compact backyard - $79</option>
+                        <option value="129" selected>Weather-ready camera house - $129</option>
+                        <option value="179">Large clear-view house - $179</option>
+                    </select>
                 </label>
-                <label>Runs per week
-                    <input type="number" name="weekly-repeats" min="1" step="1" value="4" required>
+                <label>Include an observation kit?
+                    <select name="kit-price" required>
+                        <option value="0" selected>No</option>
+                        <option value="35">Yes - $35</option>
+                    </select>
                 </label>
-                <button type="submit">Estimate weekly time</button>
-                <output aria-live="polite">Enter the task details to estimate potential time saved.</output>
+                <button type="submit">Estimate package</button>
+                <output aria-live="polite">Select a package to see an estimated price.</output>
             </form>
         </section>
         <figure>
             <img src="images/sittingwoodpecker.svg" alt="Illustration of a woodpecker sitting beside the service menu" width="263" height="317">
-            <figcaption>A short menu, so every fix stays focused.</figcaption>
+            <figcaption>A compact collection for calm backyard viewing.</figcaption>
         </figure>
     </main>
     <template data-include="components/footer.html" data-replace="%page%:services"></template>

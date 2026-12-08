@@ -2,7 +2,7 @@
 
 ## Project concept
 
-Woodpecker is a fictional pop-up booth that helps someone turn one repetitive computer task into a small script, shortcut, or mini-tool. The concept is intentionally narrow: visitors bring a task with repeatable steps and a clear outcome, then receive a simple, testable solution and handoff.
+Outstanding Woodpecker is a fictional product concept that sells birdhouses with built-in cameras for observing backyard wildlife. The collection includes compact backyard houses, weather-ready camera houses, clear-view observation models, and mounting and viewing accessories.
 
 The site presents seven facets of the concept: Home, About, Services, Hours, Location, Why, and How. The proposed schedule and locations are clearly identified as fictional rather than actual business commitments.
 
@@ -18,16 +18,16 @@ The site presents seven facets of the concept: Home, About, Services, Hours, Loc
 
 ## Stakeholders and needs
 
-- **People with repetitive digital tasks:** need a quick way to decide whether their task is suitable, understand what solution types are available, and estimate the time it might consume.
-- **Visitors considering a pop-up:** need clear information about the proposed schedule, location, process, and service boundaries so they can decide what to expect. The pages distinguish concept details from real commitments.
-- **People receiving a tool handoff:** need a solution that is understandable, testable, and limited to the agreed task. The How page describes testing with sample information and explaining operation and undo steps.
+- **Birdwatchers:** need a clear way to compare birdhouse models and understand the available viewing options.
+- **Visitors considering a pop-up:** need clear information about the proposed schedule, location, and responsible wildlife observation.
+- **Backyard owners:** need placement, mounting, maintenance, and birdhouse-fit guidance. The How page describes choosing a model and setting it up safely.
 - **Course reviewers:** need to verify the required pages, shared components, responsive presentation, validation, and interactive behavior without mistaking the concept for a live business.
 
 ## Dynamic functionality
 
-1. **Home - task idea suggestions:** the button cycles through examples of small, repetitive computer tasks.
-2. **About - task-fit check:** visitors select whether a task has repeatable steps and a clear result; the page returns guidance based on those answers.
-3. **Services - weekly time estimator:** visitors enter minutes per run and runs per week; the page calculates the estimated weekly time spent on the task.
+1. **Home - birdhouse suggestions:** the button cycles through examples of camera birdhouses and starter kits.
+2. **About - birdhouse-fit check:** visitors select whether they have a safe mounting location and weather protection; the page returns placement guidance.
+3. **Services - package estimator:** visitors select a birdhouse model and observation kit; the page calculates an estimated package price.
 
 ## Peer review and revisions
 
