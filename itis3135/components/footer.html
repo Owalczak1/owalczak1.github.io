@@ -10,4 +10,24 @@
         <a href="https://www.linkedin.com/in/oscar-walczak-755801430/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="enterprise/index.html">Design Firm Site</a>
     </nav>
+    <nav class="footer-nav" aria-label="Validation tools">
+        <a id="html-validator" href="https://validator.w3.org/nu/?doc=https%3A%2F%2Fowalczak1.github.io%2Fitis3135%2F" target="_blank" rel="noopener noreferrer">HTML Validation</a>
+        <a id="css-validator" href="https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fowalczak1.github.io%2Fitis3135%2Fstyles%2Fdefault.css&amp;profile=css3svg&amp;usermedium=all&amp;warning=1" target="_blank" rel="noopener noreferrer">CSS Validation</a>
+    </nav>
+    <script>
+        (function () {
+            var htmlValidator = document.getElementById("html-validator");
+            var cssValidator = document.getElementById("css-validator");
+            if (htmlValidator) {
+                htmlValidator.href = "https://validator.w3.org/nu/?doc=" + encodeURIComponent(window.location.href);
+            }
+            if (cssValidator) {
+                var stylesheet = document.querySelector('link[rel="stylesheet"]');
+                if (stylesheet) {
+                    var cssUrl = new URL(stylesheet.href, window.location.href).href;
+                    cssValidator.href = "https://jigsaw.w3.org/css-validator/validator?uri=" + encodeURIComponent(cssUrl) + "&profile=css3svg&usermedium=all&warning=1";
+                }
+            }
+        })();
+    </script>
 </footer>
